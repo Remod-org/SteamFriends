@@ -1,4 +1,4 @@
-﻿#region License (GPL v2)
+#region License (GPL v2)
 /*
     Copyright (c) 2025 RFC1920 <desolationoutpostpve@gmail.com>
 
@@ -26,7 +26,7 @@ using System.Net.Http;
 
 namespace Oxide.Plugins
 {
-    [Info("SteamFriends", "RFC1920", "1.0.0")]
+    [Info("SteamFriends", "RFC1920", "1.0.1")]
     [Description("Library plugin to lookup Steam friends")]
     internal class SteamFriends : RustPlugin
     {
@@ -37,9 +37,10 @@ namespace Oxide.Plugins
         {
             if (configData.debug)
             {
-                Puts("".PadLeft(indent, ' '));
+                Puts(message.PadLeft(indent, ' '));
             }
         }
+
         private void OnServerInitialized()
         {
             LoadConfigVariables();
