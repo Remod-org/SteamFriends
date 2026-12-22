@@ -6,6 +6,8 @@ The player's friend list must be public, and a steam api key is required.
 
 Data is not saved but should be repopulated on plugin load, or in the very least when players reconnect.
 
+This is not to be confused with other plugins of the same name.  Each are independent creations.
+
 ```json
 {
   "steamApiKey": null,
